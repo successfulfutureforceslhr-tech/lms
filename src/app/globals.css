@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sf-brand: #1E3A8A;
+  --sf-brand-dark: #0B1B4D;
+  --sf-brand-light: #2B4FB8;
+  --sf-accent: #F97316;
+  --sf-accent-soft: #FFF3E8;
+  --sf-surface: #F5F7FF;
+  --sf-border: #E2E8F0;
+  --sf-danger: #EF4444;
+  --sf-success: #10B981;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+  background-color: var(--sf-surface);
+  color: #1E293B;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+}
+
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Subtle dotted pattern used on hero / CTA bands */
+.bg-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.animate-floaty { animation: floaty 6s ease-in-out infinite; }
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 14px rgba(249, 115, 22, 0.35); }
+  50% { box-shadow: 0 0 26px rgba(249, 115, 22, 0.65); }
+}
+.accent-glow { animation: pulseGlow 2.6s infinite; }
+.gold-glow { animation: pulseGlow 2.6s infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-floaty, .accent-glow, .gold-glow { animation: none; }
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  body { background-color: white !important; color: black !important; }
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+}
