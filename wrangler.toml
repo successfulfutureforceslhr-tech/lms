@@ -6,7 +6,7 @@ pages_build_output_dir = ".vercel/output/static"
 # Bindings can be attached directly in Cloudflare Dashboard:
 # Workers & Pages -> successful-future-lms -> Settings -> Functions -> D1 / R2 Bindings
 # Or uncomment below when a real D1 database UUID is provisioned:
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "successful-future-db"
-# database_id = "<your-d1-database-uuid>"
+[[d1_databases]]
+binding = "DB"
+database_name = "successful-future-db"
+database_id = "a84db9d3-0b7b-4534-ace5-6e8fedf55418"
